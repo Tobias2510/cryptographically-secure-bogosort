@@ -31,7 +31,7 @@ void bogo_sort(int *array, size_t len) {
   while (!is_sorted(array, len)) {
     for (int i = 0; i < len; i++) {
 
-      if (getrandom(rand_buffer, sizeof(rand_buffer), 0) != 1) {
+      if (getrandom(rand_buffer, sizeof(rand_buffer), 0) != -1) {
         return;
       }
 
